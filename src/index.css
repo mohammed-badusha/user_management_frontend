@@ -1,0 +1,296 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f6f7fb;
+}
+
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+
+
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+  text-align: left;
+}
+
+.link {
+  color: #e40f1a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  background: rgb(239, 236, 236);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.primary {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.primary:hover:not(:disabled) {
+  filter: brightness(0.95);
+}
+
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.space {
+  justify-content: space-between;
+}
+
+.gap {
+  gap: 8px;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+
+.pager-bar {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.pager-actions {
+  display: flex;
+  gap: 8px;
+}
+
+
+.footer {
+  padding: 14px 0;
+  text-align: center;
+  font-size: 14px;
+  background-color: #2563eb;
+  color: white;
+}
+
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-card {
+  width: min(420px, 92vw);
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+}
+
+.popup-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.popup-message {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+.popup-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #6795ea;
+  color: white;
+  padding: 12px;
+  transition: width 0.2s;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+  background: #f6f7fb;
+}
+
+
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.sidebar-brand {
+  font-weight: 800;
+}
+
+.sidebar-toggle {
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+.sidebar-menu-btn {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.sidebar-menu-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.menu-text {
+  flex: 1;
+  text-align: left;
+}
+
+.chev {
+  opacity: 0.8;
+}
+
+.sidebar-sub {
+  padding-left: 10px;
+  margin-top: 6px;
+  display: grid;
+  gap: 6px;
+}
+.sidebar-link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.85);
+  transition: 0.2s;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.sidebar-link.active {
+  background: rgba(255, 255, 255, 0.22);
+  color: white;
+  font-weight: 700;
+}
+
+
+
+.home-card {
+  margin-top: 16px;
+  background: white;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.home-img {
+  width: 100%;
+  border-radius: 12px;
+}
