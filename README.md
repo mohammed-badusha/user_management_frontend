@@ -71,3 +71,4 @@ export default defineConfig([
   },
 ])
 ```
+Frontend structure cleanup branch created for PR workflow demo.
